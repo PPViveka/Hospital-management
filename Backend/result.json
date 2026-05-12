@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "steps": [
+    "Logging in...",
+    "Fetching doctors...",
+    "Creating patient...",
+    "Creating appointment...",
+    "Fetching appointments...",
+    "VERIFIED: Population successful for Test Patient 1770051096643"
+  ],
+  "error": null
+}
